@@ -4,9 +4,9 @@
 
 ## 🍂 ABOUT ME . . . ★
 
-Hi! I'm Graham (Payser) :-)
+Hi! I'm Graham :-)
 
-I am 21 y.o. (1/31), and I am a multifandom + OC artist. Warning for LOTS of yuri. I also really like the [Pacesetter](https://corporateclash.wiki.gg/wiki/Pacesetter) and [Bondholder](https://toontowneventhorizon.miraheze.org/wiki/Bondholder). :)
+I am 21 y.o. (1/31), and I am a multifandom + OC artist. If it wasn't obvious... I really like the [Pacesetter](https://corporateclash.wiki.gg/wiki/Pacesetter) and [Bondholder](https://toontowneventhorizon.miraheze.org/wiki/Bondholder). You might see me sit around with these skins.
 
 If it seems like I'm ignoring you, please do not take it personally! Ironically this game gives me very bad social anxiety, so unless I'm with friends I am very closed off and shy. I am also typically off-tab working on things, so I will not see you. Apologies!
 
